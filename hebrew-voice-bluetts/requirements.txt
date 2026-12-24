@@ -1,0 +1,1 @@
+blue-onnx[hebrew]==3.1.0

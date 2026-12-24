@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+sherpa-onnx==2.0.3
+numpy==2.5.5
+av==18.1.1

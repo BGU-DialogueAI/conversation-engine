@@ -1,0 +1,8 @@
+# Direct dependencies for bot.py, voice_turns.py, and pdf_service.py.
+# Install optional CPU Torch and Transformers separately for the MMS adapter.
+pipecat-ai[ollama,openai,runner,silero,websocket]==1.17.0
+fastapi
+httpx
+openai
+pypdfium2
+uvicorn
